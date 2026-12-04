@@ -1,6 +1,6 @@
 {
   "name": "AstroMeteo ESP2 ALPACA",
-  "version": "9.0.7b",
+  "version": "10.1.1y",
   "new_install_prompt_erase": true,
   "builds": [
     {
